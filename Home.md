@@ -8,9 +8,6 @@ Welcome to the pretrained-salsanext wiki!
 
 신경망을 ONNX 모델 형식으로 내보내기
 
-[페이지 내 모두 축소](javascript:void(0);)
-
-
 
 ### 구문
 
